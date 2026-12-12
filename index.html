@@ -1,1 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ProDesk IT — Web engineering, search optimization, and digital growth studio." />
+  <title>ProDesk IT — Digital Studio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class'
+    };
+  </script>
+  <script>
+    (function () {
+      const saved = localStorage.getItem('prodeskit_theme');
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (saved === 'dark' || (!saved && prefersDark)) {
+        document.documentElement.classList.add('dark');
+        document.addEventListener('DOMContentLoaded', () => document.body.classList.add('dark'));
+      }
+    })();
+  </script>
+</head>
+<body class="bg-[#FAF9F6] text-[#121316] dark:bg-[#121316] dark:text-[#FAF9F6] transition-colors duration-300 antialiased selection:bg-[#D95D39] selection:text-white">
 
+  <header class="sticky top-0 z-50 border-b border-black/10 dark:border-white/10 bg-[#FAF9F6]/80 dark:bg-[#121316]/80 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#home" aria-label="ProDesk IT Home" class="flex items-center gap-2.5 font-semibold tracking-tight text-lg">
+        <span class="inline-block w-2.5 h-2.5 rounded-full bg-[#D95D39]" aria-hidden="true"></span>
+        <span>ProDesk IT</span>
+      </a>
+
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-8 text-sm">
+        <a href="#home" class="hover:text-[#D95D39] transition-colors">Home</a>
+        <a href="#about" class="hover:text-[#D95D39] transition-colors">About</a>
+        <a href="#services" class="hover:text-[#D95D39] transition-colors">Services</a>
+        <a href="#contact" class="hover:text-[#D95D39] transition-colors">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <button
+          id="theme-toggle"
+          type="button"
+          aria-label="Toggle dark or light mode"
+          class="px-3.5 py-1.5 rounded-full text-xs font-medium border border-black/15 dark:border-white/15 hover:border-[#D95D39] hover:text-[#D95D39] transition-all cursor-pointer"
+        >
+          <span id="theme-label">Dark Mode</span>
+        </button>
+
+        <button
+          id="menu-toggle"
+          type="button"
+          aria-label="Toggle mobile menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          class="md:hidden p-2 rounded-lg border border-black/15 dark:border-white/15 hover:border-[#D95D39] transition-colors cursor-pointer"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden border-t border-black/10 dark:border-white/10 bg-[#FAF9F6] dark:bg-[#121316] px-6 py-4">
+      <div class="flex flex-col gap-3 text-sm">
+        <a href="#home" class="mobile-link py-1.5 hover:text-[#D95D39] transition-colors">Home</a>
+        <a href="#about" class="mobile-link py-1.5 hover:text-[#D95D39] transition-colors">About</a>
+        <a href="#services" class="mobile-link py-1.5 hover:text-[#D95D39] transition-colors">Services</a>
+        <a href="#contact" class="mobile-link py-1.5 hover:text-[#D95D39] transition-colors">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="max-w-6xl mx-auto px-6 pt-20 pb-24 border-b border-black/10 dark:border-white/10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-end">
+        <div class="lg:col-span-8">
+          <p class="text-xs uppercase tracking-[0.2em] text-[#D95D39] font-semibold mb-4">
+            ProDesk IT Studio
+          </p>
+          <h1 class="text-4xl sm:text-6xl font-semibold tracking-tight leading-[1.08]">
+            We Build Digital Experiences
+          </h1>
+        </div>
+        <div class="lg:col-span-4 space-y-6">
+          <p class="text-base text-black/75 dark:text-white/75 leading-relaxed">
+            Fast, accessible web products, search visibility systems, and clear digital growth strategies built for modern teams.
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a
+              href="#services"
+              class="inline-flex items-center justify-center px-5 py-3 rounded-full bg-[#D95D39] text-white text-sm font-medium hover:bg-[#c04e2d] hover:scale-[1.03] active:scale-[0.99] transition-all duration-200 shadow-sm hover:shadow-md"
+            >
+              Get Started
+            </a>
+            <a
+              href="#contact"
+              class="inline-flex items-center justify-center px-5 py-3 rounded-full border border-black/20 dark:border-white/20 text-sm font-medium hover:border-[#D95D39] hover:text-[#D95D39] hover:scale-[1.02] transition-all duration-200"
+            >
+              Talk to Us
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="max-w-6xl mx-auto px-6 py-20 border-b border-black/10 dark:border-white/10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+        <div class="lg:col-span-4">
+          <p class="text-xs uppercase tracking-[0.2em] text-black/50 dark:text-white/50 font-semibold">
+            01 / About
+          </p>
+          <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight mt-2">
+            Structured engineering without clutter.
+          </h2>
+        </div>
+        <div class="lg:col-span-8 space-y-6">
+          <p class="text-base sm:text-lg text-black/80 dark:text-white/80 leading-relaxed">
+            ProDesk IT partners with growing businesses to design and ship responsive websites, technical SEO foundations, and focused marketing campaigns that stay easy to maintain over time.
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-4 border-t border-black/10 dark:border-white/10">
+            <div>
+              <p class="text-sm font-semibold">Performance First</p>
+              <p class="text-sm text-black/65 dark:text-white/65 mt-1">Lean layouts and fast load times across desktop and mobile screens.</p>
+            </div>
+            <div>
+              <p class="text-sm font-semibold">Accessible by Default</p>
+              <p class="text-sm text-black/65 dark:text-white/65 mt-1">Clear contrast, keyboard support, and semantic structure on every page.</p>
+            </div>
+            <div>
+              <p class="text-sm font-semibold">Measurable Outcomes</p>
+              <p class="text-sm text-black/65 dark:text-white/65 mt-1">Practical execution focused on traffic quality, speed, and conversion.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="max-w-6xl mx-auto px-6 py-20 border-b border-black/10 dark:border-white/10">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
+        <div>
+          <p class="text-xs uppercase tracking-[0.2em] text-black/50 dark:text-white/50 font-semibold">
+            02 / Services
+          </p>
+          <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight mt-2">
+            Core Capabilities
+          </h2>
+        </div>
+        <p class="text-sm text-black/65 dark:text-white/65 max-w-sm">
+          Three focused service tracks designed to work together or as standalone engagements.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <article class="group p-7 rounded-2xl border border-black/12 dark:border-white/12 bg-white/70 dark:bg-white/[0.03] hover:-translate-y-2 hover:shadow-xl hover:border-[#D95D39]/60 transition-all duration-300">
+          <span class="text-xs font-mono text-[#D95D39] font-semibold">01</span>
+          <h3 class="text-xl font-semibold mt-4">SEO</h3>
+          <p class="text-sm text-black/70 dark:text-white/70 mt-3 leading-relaxed">
+            Technical site audits, keyword mapping, clean metadata, and on-page improvements that help your pages rank for high-intent search queries.
+          </p>
+        </article>
+
+        <article class="group p-7 rounded-2xl border border-black/12 dark:border-white/12 bg-white/70 dark:bg-white/[0.03] hover:-translate-y-2 hover:shadow-xl hover:border-[#D95D39]/60 transition-all duration-300">
+          <span class="text-xs font-mono text-[#D95D39] font-semibold">02</span>
+          <h3 class="text-xl font-semibold mt-4">Web Development</h3>
+          <p class="text-sm text-black/70 dark:text-white/70 mt-3 leading-relaxed">
+            Responsive front-end interfaces and reliable web applications engineered for speed, clarity, and smooth interactions on every device.
+          </p>
+        </article>
+
+        <article class="group p-7 rounded-2xl border border-black/12 dark:border-white/12 bg-white/70 dark:bg-white/[0.03] hover:-translate-y-2 hover:shadow-xl hover:border-[#D95D39]/60 transition-all duration-300">
+          <span class="text-xs font-mono text-[#D95D39] font-semibold">03</span>
+          <h3 class="text-xl font-semibold mt-4">Digital Marketing</h3>
+          <p class="text-sm text-black/70 dark:text-white/70 mt-3 leading-relaxed">
+            Targeted landing pages, campaign messaging, and conversion refinements that turn visitors into qualified leads and repeat customers.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="max-w-6xl mx-auto px-6 py-20">
+      <div class="rounded-2xl border border-black/12 dark:border-white/12 bg-white/80 dark:bg-white/[0.03] p-8 sm:p-12 flex flex-col md:flex-row md:items-center justify-between gap-8">
+        <div>
+          <p class="text-xs uppercase tracking-[0.2em] text-[#D95D39] font-semibold">
+            03 / Contact
+          </p>
+          <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight mt-2">
+            Ready to launch your next release?
+          </h2>
+          <p class="text-sm sm:text-base text-black/70 dark:text-white/70 mt-2 max-w-xl">
+            Reach out to ProDesk IT directly to discuss timelines, scope, and deliverables.
+          </p>
+        </div>
+        <a
+          href="mailto:hello@prodeskit.com"
+          class="inline-flex items-center justify-center px-6 py-3.5 rounded-full bg-[#121316] text-white dark:bg-[#FAF9F6] dark:text-[#121316] text-sm font-medium hover:bg-[#D95D39] hover:text-white dark:hover:bg-[#D95D39] dark:hover:text-white hover:scale-[1.03] transition-all duration-200 shrink-0"
+        >
+          hello@prodeskit.com
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-black/10 dark:border-white/10 py-8">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-black/65 dark:text-white/65">
+      <p>&copy; 2026 ProDesk IT. All rights reserved.</p>
+      <div class="flex items-center gap-5">
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="ProDesk IT on GitHub" class="hover:text-[#D95D39] transition-colors">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd" />
+          </svg>
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="ProDesk IT on LinkedIn" class="hover:text-[#D95D39] transition-colors">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M19 3A2 2 0 0121 5v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14m-.5 15.5v-5.3a3.26 3.26 0 00-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 011.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 001.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 00-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+          </svg>
+        </a>
+        <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="ProDesk IT on X" class="hover:text-[#D95D39] transition-colors">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const themeToggle = document.getElementById('theme-toggle');
+    const themeLabel = document.getElementById('theme-label');
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    function syncThemeLabel() {
+      const isDark = document.body.classList.contains('dark') || document.documentElement.classList.contains('dark');
+      themeLabel.textContent = isDark ? 'Light Mode' : 'Dark Mode';
+    }
+
+    syncThemeLabel();
+
+    themeToggle.addEventListener('click', () => {
+      document.body.classList.toggle('dark');
+      document.documentElement.classList.toggle('dark');
+      const isDark = document.body.classList.contains('dark');
+      localStorage.setItem('prodeskit_theme', isDark ? 'dark' : 'light');
+      syncThemeLabel();
+    });
+
+    menuToggle.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      menuToggle.setAttribute('aria-expanded', String(isHidden));
+    });
+
+    document.querySelectorAll('.mobile-link').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  </script>
+</body>
+</html>
